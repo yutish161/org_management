@@ -1,9 +1,6 @@
-Here’s a clean, ready-to-use `README.md` for your **Org Management Backend** project. You can copy this entirely and paste it into your GitHub repo editor:
+## Org Management Backend
 
-```markdown
-# Org Management Backend
-
-This is a backend service for managing organizations and admin users. Built using **FastAPI** with **MongoDB** as the database.
+This is a backend service for managing organizations and admin users. Built using FastAPI with MongoDB as the database.
 
 ---
 
@@ -121,11 +118,3 @@ python -m uvicorn app.main:app --reload --port 8000
 
 **Yutish Ram**
 
-```
-
----
-
-If you want, I can also **make a super-short “high-level diagram” section** for this README, which satisfies your assessment requirement. This will make your submission look fully complete.  
-
-Do you want me to do that?
-```
